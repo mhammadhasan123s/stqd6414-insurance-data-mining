@@ -1,4 +1,4 @@
-# Medical Insurance Cost — Data Transformation & Reduction
+# Medical Insurance Cost "Data Transformation & Reduction"
 
 > **Course:** STQD6414 — Data Mining
 > **Assignment:** Presentation 2 (10 marks)
